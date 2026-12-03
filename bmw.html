@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta name="author" content="Prestige Motors"/>
+    <meta name="keywords" content="voitures, Mustang, Koenigsegg, BMW, Mercedes"/>
+    <meta name="description" content="Présentation de BMW"/>
+    <title>Prestige Motors - BMW</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bmw">
+<div class="container py-3">
+    <a id="haut"></a>
+    <header id="entete" class="text-center p-4 p-md-5 rounded-4 border border-2 border-brand">
+        <h1 class="display-4">BMW</h1>
+        <p>Le plaisir de conduire</p>
+    </header>
+
+    <nav class="navbar navbar-expand-md bg-body-tertiary rounded-3 my-3">
+        <div class="container-fluid">
+            <a class="navbar-brand text-brand" href="index.html">Prestige Motors</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav mx-auto">
+                <li class="nav-item"><a class="nav-link text-uppercase" href="index.html">Accueil</a></li>
+                <li class="nav-item"><a class="nav-link text-uppercase" href="mustang.html">Mustang</a></li>
+                <li class="nav-item"><a class="nav-link text-uppercase" href="koenigsegg.html">Koenigsegg</a></li>
+                <li class="nav-item"><a class="nav-link text-uppercase active" href="bmw.html" aria-current="page">BMW</a></li>
+                <li class="nav-item"><a class="nav-link text-uppercase" href="mercedes.html">Mercedes</a></li>
+                <li class="nav-item"><a class="nav-link text-uppercase" href="comparatif.html">Comparatif</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="contenu card p-3 p-md-4 border-top border-4 border-brand">
+        <ul class="sommaire nav gap-2 mb-3">
+            <li class="nav-item"><a class="btn btn-sm btn-outline-brand rounded-pill" href="#histoire">Histoire</a></li>
+            <li class="nav-item"><a class="btn btn-sm btn-outline-brand rounded-pill" href="#fiche">Fiche technique</a></li>
+            <li class="nav-item"><a class="btn btn-sm btn-outline-brand rounded-pill" href="#points">Points forts</a></li>
+            <li class="nav-item"><a class="btn btn-sm btn-outline-brand rounded-pill" href="#modeles">Modèles marquants</a></li>
+        </ul>
+
+        <div class="text-center mb-4">
+            <img src="images/bmw.jpg" alt="BMW M3" class="photo img-fluid rounded-4 border border-3"/>
+        </div>
+
+        <p class="intro lead">Fondée en <strong>1916</strong> à Munich, en Allemagne, BMW (<em>Bayerische Motoren Werke</em>) est connue pour ses voitures sportives et agréables à conduire. Son logo bleu et blanc rappelle les couleurs de la Bavière.</p>
+
+        <a id="histoire"></a>
+        <h2 class="section-titre h3 border-bottom border-3 border-brand pb-2 mt-4">Histoire</h2>
+        <p>BMW a d'abord construit des moteurs d'avion avant de produire sa première voiture en 1928. Peu à peu, la marque s'est fait un nom grâce à ses berlines dynamiques.</p>
+        <p>En 1972 naît la division <strong>BMW M</strong>, spécialisée dans les versions sportives. La première M3 arrive en 1986 et reste aujourd'hui une référence.</p>
+        <p><a href="#haut">Haut</a></p>
+
+        <a id="fiche"></a>
+        <h2 class="section-titre h3 border-bottom border-3 border-brand pb-2 mt-4">Fiche technique</h2>
+        <div class="table-responsive"><table class="fiche table table-dark table-striped table-hover table-bordered">
+            <caption class="caption-top">BMW M3</caption>
+            <tr>
+                <th scope="row">Constructeur</th>
+                <td>BMW AG</td>
+            </tr>
+            <tr>
+                <th scope="row">Pays</th>
+                <td>Allemagne</td>
+            </tr>
+            <tr>
+                <th scope="row">Fondation</th>
+                <td>1916 (Munich)</td>
+            </tr>
+            <tr>
+                <th scope="row">Version présentée</th>
+                <td>M3 Competition</td>
+            </tr>
+            <tr>
+                <th scope="row">Moteur</th>
+                <td>3.0 L six cylindres en ligne biturbo</td>
+            </tr>
+            <tr>
+                <th scope="row">Puissance</th>
+                <td>environ 510 ch</td>
+            </tr>
+            <tr>
+                <th scope="row">Transmission</th>
+                <td>Automatique 8 rapports</td>
+            </tr>
+            <tr>
+                <th scope="row">0 à 100 km/h</th>
+                <td>environ 3,5 à 3,9 s selon la version</td>
+            </tr>
+        </table></div>
+        <p><a href="#haut">Haut</a></p>
+
+        <a id="points"></a>
+        <h2 class="section-titre h3 border-bottom border-3 border-brand pb-2 mt-4">Points forts</h2>
+        <ul class="points list-group list-group-flush mb-3">
+            <li class="list-group-item bg-transparent">Un excellent comportement sur route</li>
+            <li class="list-group-item bg-transparent">Un moteur six cylindres plein de caractère</li>
+            <li class="list-group-item bg-transparent">Un intérieur moderne et soigné</li>
+            <li class="list-group-item bg-transparent">Une grande gamme : berlines, SUV, électriques</li>
+        </ul>
+
+        <a id="modeles"></a>
+        <h2 class="section-titre h3 border-bottom border-3 border-brand pb-2 mt-4">Modèles marquants</h2>
+        <ol class="modeles ps-4">
+            <li><strong>1928</strong> : Première voiture de la marque</li>
+            <li><strong>1972</strong> : Création de la division BMW M</li>
+            <li><strong>1986</strong> : Première M3, née pour la compétition</li>
+            <li><strong>2013</strong> : BMW i3 : une voiture électrique</li>
+            <li><strong>Aujourd'hui</strong> : La M3 Competition de la génération actuelle</li>
+        </ol>
+
+        <blockquote class="blockquote border-start border-4 border-brand ps-3 py-2 my-4">Chez BMW, tout commence par le plaisir de conduire.</blockquote>
+
+        <p>
+            <a href="#haut">Haut</a> -
+            <a href="comparatif.html" title="Voir le tableau comparatif">Comparer avec les autres marques</a> -
+            <a href="index.html">Retour à l'accueil</a>
+        </p>
+    </div>
+
+    <footer id="pied" class="text-center small py-3 mt-3 border-top border-2 border-brand">
+        PRESTIGE MOTORS - Projet HTML5 / CSS -
+        <a href="mailto:contact@prestigemotors.com?subject=Question">Nous écrire</a>
+    </footer>
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+
+body{background-color:#0b0b0b;line-height:1.6}
+::selection{background:var(--brand);color:#000}
+
+
+body{--brand:#c9a24b;--brand-link:#c9a24b;--brand-on:#000}
+body.mustang{--brand:#2f6fdc;--brand-link:#5b95f0;--brand-on:#fff}
+body.koenigsegg{--brand:#ff8c00;--brand-link:#ff8c00}
+body.bmw{--brand:#5aaaff;--brand-link:#5aaaff}
+body.mercedes{--brand:#c8c8d2;--brand-link:#c8c8d2}
+
+a{color:var(--brand-link)}
+a:hover{color:#fff;text-shadow:0 0 10px var(--brand)}
+.border-brand{border-color:var(--brand)!important}
+.text-brand{color:var(--brand-link)!important}
+.btn-outline-brand{--bs-btn-color:var(--brand-link);--bs-btn-border-color:var(--brand);
+  --bs-btn-hover-color:var(--brand-on);--bs-btn-hover-bg:var(--brand);--bs-btn-hover-border-color:var(--brand);
+  --bs-btn-active-color:var(--brand-on);--bs-btn-active-bg:var(--brand);--bs-btn-active-border-color:var(--brand)}
+.navbar .nav-link.active,.navbar .nav-link:hover{color:var(--brand-on);background:var(--brand);border-radius:6px}
+
+#entete{background-image:url('images/fond.jpg');background-size:cover}
+#entete h1{font-family:Georgia,serif;color:var(--brand-link);letter-spacing:10px;text-transform:uppercase;text-shadow:3px 3px 6px #000;transition:.3s}
+#entete h1:hover{color:#fff;letter-spacing:14px;text-shadow:0 0 15px var(--brand)}
+#entete p{font-style:italic;letter-spacing:3px;margin:0}
+@media(max-width:576px){#entete h1{font-size:2rem;letter-spacing:4px}}
+
+.contenu{background-color:#151515;box-shadow:0 0 20px #000}
+.section-titre{font-family:Georgia,serif}
+.section-titre::before{content:"// ";color:var(--brand-link)}
+.intro::first-letter{font-size:3em;font-weight:bold;color:var(--brand-link)}
+.photo{max-width:75%;box-shadow:8px 8px 0 #000;transition:.3s}
+.photo:hover{border-color:var(--brand)!important;box-shadow:0 0 25px var(--brand)}
+blockquote{font-style:italic;background:#1f1f1f}
+blockquote:hover{box-shadow:0 0 12px var(--brand)}
+
+
+.points li::before{content:"\25C6";color:var(--brand-link);margin-right:.6rem}
+.points li:hover{color:var(--brand-link)}
+ol.modeles{list-style-type:decimal-leading-zero}
+ol.modeles>li{padding:6px}
+ol.modeles>li:hover{background:#222}
+
+
+.fiche th{width:30%;color:var(--brand-link)}
+.table-brand-head{--bs-table-bg:var(--brand);--bs-table-color:var(--brand-on);--bs-table-striped-bg:var(--brand);--bs-table-hover-bg:var(--brand)}
+.titre-table{text-align:center;text-transform:uppercase;letter-spacing:4px}
+
+
+.carte{transition:.3s}
+.carte:hover{border-color:var(--brand);box-shadow:0 0 20px var(--brand);transform:translateY(-4px)}
+.carte:hover h3{color:var(--brand-link)}
+
+#pied{background:#000;color:#aaa;letter-spacing:1px}
