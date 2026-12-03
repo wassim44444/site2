@@ -1,412 +1,53 @@
-/* ===================== STYLE GENERAL ===================== */
-* {
-    font-family: Verdana, Arial, sans-serif;
-}
 
-body {
-    background-color: #0b0b0b;
-    color: #dddddd;
-    font-size: 16px;
-    line-height: 160%;
-    padding: 15px;
-}
+body{background-color:#0b0b0b;line-height:1.6}
+::selection{background:var(--brand);color:#000}
 
-::selection {
-    background-color: #c9a24b;
-    color: black;
-}
 
-/* ===================== EN-TETE ===================== */
-#entete {
-    background-image: url('images/fond.jpg');
-    text-align: center;
-    padding: 40px;
-    border: 2px solid #c9a24b;
-    border-radius: 12px;
-}
+body{--brand:#c9a24b;--brand-link:#c9a24b;--brand-on:#000}
+body.mustang{--brand:#2f6fdc;--brand-link:#5b95f0;--brand-on:#fff}
+body.koenigsegg{--brand:#ff8c00;--brand-link:#ff8c00}
+body.bmw{--brand:#5aaaff;--brand-link:#5aaaff}
+body.mercedes{--brand:#c8c8d2;--brand-link:#c8c8d2}
 
-#entete h1 {
-    font-family: Georgia, serif;
-    font-size: 54px;
-    color: #c9a24b;
-    letter-spacing: 10px;
-    text-transform: uppercase;
-    text-shadow: 3px 3px 6px black;
-}
+a{color:var(--brand-link)}
+a:hover{color:#fff;text-shadow:0 0 10px var(--brand)}
+.border-brand{border-color:var(--brand)!important}
+.text-brand{color:var(--brand-link)!important}
+.btn-outline-brand{--bs-btn-color:var(--brand-link);--bs-btn-border-color:var(--brand);
+  --bs-btn-hover-color:var(--brand-on);--bs-btn-hover-bg:var(--brand);--bs-btn-hover-border-color:var(--brand);
+  --bs-btn-active-color:var(--brand-on);--bs-btn-active-bg:var(--brand);--bs-btn-active-border-color:var(--brand)}
+.navbar .nav-link.active,.navbar .nav-link:hover{color:var(--brand-on);background:var(--brand);border-radius:6px}
 
-#entete h1:hover {
-    color: white;
-    letter-spacing: 14px;
-    text-shadow: 0px 0px 15px #c9a24b;
-}
+#entete{background-image:url('images/fond.jpg');background-size:cover}
+#entete h1{font-family:Georgia,serif;color:var(--brand-link);letter-spacing:10px;text-transform:uppercase;text-shadow:3px 3px 6px #000;transition:.3s}
+#entete h1:hover{color:#fff;letter-spacing:14px;text-shadow:0 0 15px var(--brand)}
+#entete p{font-style:italic;letter-spacing:3px;margin:0}
+@media(max-width:576px){#entete h1{font-size:2rem;letter-spacing:4px}}
 
-#entete p {
-    font-style: italic;
-    font-size: 18px;
-    letter-spacing: 3px;
-    color: #eeeeee;
-}
+.contenu{background-color:#151515;box-shadow:0 0 20px #000}
+.section-titre{font-family:Georgia,serif}
+.section-titre::before{content:"// ";color:var(--brand-link)}
+.intro::first-letter{font-size:3em;font-weight:bold;color:var(--brand-link)}
+.photo{max-width:75%;box-shadow:8px 8px 0 #000;transition:.3s}
+.photo:hover{border-color:var(--brand)!important;box-shadow:0 0 25px var(--brand)}
+blockquote{font-style:italic;background:#1f1f1f}
+blockquote:hover{box-shadow:0 0 12px var(--brand)}
 
-/* ===================== MENU HORIZONTAL ===================== */
-ul#menu {
-    padding: 0;
-    text-align: center;
-}
 
-ul#menu li {
-    display: inline;
-}
+.points li::before{content:"\25C6";color:var(--brand-link);margin-right:.6rem}
+.points li:hover{color:var(--brand-link)}
+ol.modeles{list-style-type:decimal-leading-zero}
+ol.modeles>li{padding:6px}
+ol.modeles>li:hover{background:#222}
 
-ul#menu li a {
-    background-color: #1c1c1c;
-    color: white;
-    padding: 12px 22px;
-    text-decoration: none;
-    text-transform: uppercase;
-    font-size: 14px;
-    letter-spacing: 2px;
-    border-radius: 6px 6px 0 0;
-    border-bottom: 3px solid #c9a24b;
-}
 
-ul#menu li a:hover {
-    background-color: #c9a24b;
-    color: black;
-    text-shadow: none;
-    letter-spacing: 3px;
-}
+.fiche th{width:30%;color:var(--brand-link)}
+.table-brand-head{--bs-table-bg:var(--brand);--bs-table-color:var(--brand-on);--bs-table-striped-bg:var(--brand);--bs-table-hover-bg:var(--brand)}
+.titre-table{text-align:center;text-transform:uppercase;letter-spacing:4px}
 
-/* ===================== LIENS ===================== */
-a:link {
-    color: #c9a24b;
-}
 
-a:visited {
-    color: #c9a24b;
-}
+.carte{transition:.3s}
+.carte:hover{border-color:var(--brand);box-shadow:0 0 20px var(--brand);transform:translateY(-4px)}
+.carte:hover h3{color:var(--brand-link)}
 
-a:hover {
-    color: white;
-    text-shadow: 0px 0px 10px #c9a24b;
-}
-
-a:active {
-    color: grey;
-}
-
-/* ===================== CONTENU ===================== */
-.contenu {
-    background-color: #151515;
-    border: 1px solid #333333;
-    border-top: 5px solid #c9a24b;
-    border-radius: 12px;
-    padding: 25px;
-    box-shadow: 0px 0px 20px black;
-}
-
-h2 {
-    font-family: Georgia, serif;
-    font-size: 28px;
-    color: white;
-    border-bottom: 3px solid #c9a24b;
-    padding: 6px;
-}
-
-h2::before {
-    content: "// ";
-    color: #c9a24b;
-}
-
-h2:hover {
-    color: #c9a24b;
-}
-
-.intro::first-letter {
-    font-size: 3em;
-    font-weight: bold;
-    color: #c9a24b;
-}
-
-.centre {
-    text-align: center;
-}
-
-strong {
-    color: white;
-}
-
-mark {
-    background-color: #c9a24b;
-    color: black;
-}
-
-blockquote {
-    background-color: #1f1f1f;
-    border-left: 6px solid #c9a24b;
-    font-style: italic;
-    font-size: 18px;
-    padding: 15px;
-}
-
-blockquote:hover {
-    background-color: #2a2a2a;
-    box-shadow: 0px 0px 12px #c9a24b;
-}
-
-/* ===================== IMAGES ===================== */
-img.photo {
-    width: 75%;
-    border: 4px solid #333333;
-    border-radius: 12px;
-    box-shadow: 8px 8px 0px black;
-}
-
-img.photo:hover {
-    border-color: #c9a24b;
-    box-shadow: 0px 0px 25px #c9a24b;
-}
-
-img.photo-carte {
-    width: 100%;
-    border: 3px solid transparent;
-    border-radius: 10px;
-}
-
-img.photo-carte:hover {
-    border-color: #c9a24b;
-}
-
-/* ===================== LISTES ===================== */
-ul.points li {
-    list-style-image: url(images/point.svg);
-    padding: 5px;
-}
-
-ul.points li:hover {
-    color: #c9a24b;
-    font-size: 18px;
-}
-
-ol {
-    list-style-type: decimal-leading-zero;
-}
-
-ol li {
-    padding: 6px;
-}
-
-ol li:hover {
-    color: white;
-    background-color: #222222;
-}
-
-ol ul {
-    list-style-type: circle;
-}
-
-/* sommaire horizontal */
-ul.sommaire {
-    padding: 0;
-}
-
-ul.sommaire li {
-    display: inline;
-}
-
-ul.sommaire li a {
-    border: 1px solid #c9a24b;
-    border-radius: 20px;
-    padding: 6px 16px;
-    text-decoration: none;
-    font-size: 14px;
-}
-
-ul.sommaire li a:hover {
-    background-color: #c9a24b;
-    color: black;
-    text-shadow: none;
-}
-
-/* ===================== TABLEAUX DE DONNEES ===================== */
-table.donnees {
-    width: 100%;
-    border-collapse: collapse;
-}
-
-table.donnees, table.donnees th, table.donnees td {
-    border: 1px solid #444444;
-}
-
-table.donnees th, table.donnees td {
-    padding: 12px;
-    text-align: left;
-}
-
-table.donnees th {
-    background-color: #c9a24b;
-    color: black;
-}
-
-table.donnees caption {
-    font-family: Georgia, serif;
-    font-size: 20px;
-    font-weight: bold;
-    color: white;
-    padding: 10px;
-}
-
-table.donnees tr:nth-child(even) {
-    background-color: #1f1f1f;
-}
-
-table.donnees tr:hover {
-    background-color: #33290f;
-}
-
-table.donnees tr:hover td {
-    color: #c9a24b;
-}
-
-table.fiche th {
-    width: 30%;
-    background-color: #222222;
-    color: #c9a24b;
-}
-
-.titre-table {
-    background-color: #222222;
-    color: white;
-    text-align: center;
-    text-transform: uppercase;
-    letter-spacing: 4px;
-}
-
-.centre-cellule {
-    text-align: center;
-}
-
-/* ===================== CARTES (page d'accueil) ===================== */
-table.cartes {
-    width: 100%;
-    border-collapse: separate;
-    border-spacing: 20px;
-}
-
-table.cartes td {
-    width: 50%;
-    background-color: #1c1c1c;
-    border: 2px solid #333333;
-    border-radius: 14px;
-    padding: 15px;
-    text-align: center;
-    vertical-align: top;
-}
-
-table.cartes td:hover {
-    background-color: #262626;
-    border-color: #c9a24b;
-    box-shadow: 0px 0px 20px #c9a24b;
-}
-
-table.cartes h3 {
-    font-family: Georgia, serif;
-    font-size: 26px;
-    color: white;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-}
-
-table.cartes td:hover h3 {
-    color: #c9a24b;
-    letter-spacing: 5px;
-}
-
-table.cartes a {
-    border: 1px solid #c9a24b;
-    border-radius: 20px;
-    padding: 8px 20px;
-    text-decoration: none;
-}
-
-table.cartes a:hover {
-    background-color: #c9a24b;
-    color: black;
-    text-shadow: none;
-}
-
-/* ===================== COULEURS PAR MARQUE ===================== */
-.mustang .contenu, .mustang h2, .mustang ul.sommaire li a, .mustang blockquote {
-    border-color: #2f6fdc;
-}
-.mustang h2::before, .mustang table.fiche th, .mustang a:link, .mustang a:visited {
-    color: #5b95f0;
-}
-.mustang table.donnees th {
-    background-color: #2f6fdc;
-    color: white;
-}
-.mustang ul.sommaire li a:hover {
-    background-color: #2f6fdc;
-    color: white;
-}
-
-.koenigsegg .contenu, .koenigsegg h2, .koenigsegg ul.sommaire li a, .koenigsegg blockquote {
-    border-color: #ff8c00;
-}
-.koenigsegg h2::before, .koenigsegg table.fiche th, .koenigsegg a:link, .koenigsegg a:visited {
-    color: #ff8c00;
-}
-.koenigsegg table.donnees th {
-    background-color: #ff8c00;
-    color: black;
-}
-.koenigsegg ul.sommaire li a:hover {
-    background-color: #ff8c00;
-    color: black;
-}
-
-.bmw .contenu, .bmw h2, .bmw ul.sommaire li a, .bmw blockquote {
-    border-color: #5aaaff;
-}
-.bmw h2::before, .bmw table.fiche th, .bmw a:link, .bmw a:visited {
-    color: #5aaaff;
-}
-.bmw table.donnees th {
-    background-color: #5aaaff;
-    color: black;
-}
-.bmw ul.sommaire li a:hover {
-    background-color: #5aaaff;
-    color: black;
-}
-
-.mercedes .contenu, .mercedes h2, .mercedes ul.sommaire li a, .mercedes blockquote {
-    border-color: #c8c8d2;
-}
-.mercedes h2::before, .mercedes table.fiche th, .mercedes a:link, .mercedes a:visited {
-    color: #c8c8d2;
-}
-.mercedes table.donnees th {
-    background-color: #c8c8d2;
-    color: black;
-}
-.mercedes ul.sommaire li a:hover {
-    background-color: #c8c8d2;
-    color: black;
-}
-
-/* ===================== PIED DE PAGE ===================== */
-#pied {
-    background-color: black;
-    border-top: 2px solid #c9a24b;
-    color: #aaaaaa;
-    text-align: center;
-    padding: 18px;
-    font-size: 14px;
-    letter-spacing: 1px;
-}
-
-/* survol des liens dans les pages de marque */
-.mustang a:hover, .koenigsegg a:hover, .bmw a:hover, .mercedes a:hover {
-    color: white;
-}
+#pied{background:#000;color:#aaa;letter-spacing:1px}
