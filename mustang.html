@@ -57,7 +57,14 @@
 
         <a id="fiche"></a>
         <h2 class="section-titre h3 border-bottom border-3 border-brand pb-2 mt-4">Fiche technique</h2>
-        <div class="table-responsive"><table class="fiche table table-dark table-striped table-hover table-bordered">
+        <div class="row g-2 align-items-center mb-3" id="ajoutFiche">
+            <div class="col-md-4"><input type="text" id="nomInfo" class="form-control" placeholder="Caractéristique (ex : Couleur)"/></div>
+            <div class="col-md-5"><input type="text" id="valeurInfo" class="form-control" placeholder="Valeur (ex : Rouge)"/></div>
+            <div class="col-md-3 d-grid"><button type="button" id="boutonAjouter" class="btn btn-outline-brand">Ajouter à la fiche</button></div>
+            <div class="col-12 text-danger small" id="messageAjout"></div>
+        </div>
+
+        <div class="table-responsive"><table id="tableFiche" class="fiche table table-dark table-striped table-hover table-bordered">
             <caption class="caption-top">Ford Mustang</caption>
             <tr>
                 <th scope="row">Constructeur</th>
@@ -132,5 +139,6 @@
     </footer>
 </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="ajout.js"></script>
 </body>
 </html>
